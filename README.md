@@ -1,6 +1,6 @@
 # EdgeExl for Windows: app screenshots
 
-Version 1.0.0, build 128, captured 28 December 2026. Names and email addresses are demo values.
+Version 1.0.0, captured 28 December 2026. The Doubts page and all teacher, school and parent pages except Home are from build 129; the rest are from build 128. Names and email addresses are demo values.
 
 - [Setup and sign-in](#setup-and-sign-in)
 - [Student](#student)
